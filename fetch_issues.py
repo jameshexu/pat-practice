@@ -2,7 +2,7 @@ import os
 import urllib.request
 import json
 
-# 从环境变量读取 Token，绝不硬编码在代码里
+# 修改了一些2026年11月9日
 token =os.getenv("GITHUB_TOKEN")
 if not token:
     print("错误：未找到 GITHUB_TOKEN 环境变量！")

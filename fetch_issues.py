@@ -1,7 +1,7 @@
 import os
 import urllib.request
 import json
-
+# 修复了导入问题
 # 修改了一些2026年11月9日
 token =os.getenv("GITHUB_TOKEN")
 if not token:
